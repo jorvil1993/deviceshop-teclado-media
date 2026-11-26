@@ -210,6 +210,20 @@
       "bytes": 5638608,
       "extension": "gif",
       "mime": "image/gif"
+    },
+    "fkbn1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v10/fkbn1.jpg",
+      "sha256": "621b07f6066f0171e98bf50d60400460f6a4492762d5b639d67f8027f095e857",
+      "bytes": 96792,
+      "extension": "jpg",
+      "mime": "image/jpeg"
+    },
+    "vkbn1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v10/vkbn1.gif",
+      "sha256": "635da23f359981e5031b9e1e9b6638aabaa0fc9332451c9825b95e8e9b17b57f",
+      "bytes": 6429395,
+      "extension": "gif",
+      "mime": "image/gif"
     }
   }
 }
