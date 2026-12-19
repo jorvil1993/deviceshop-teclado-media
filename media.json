@@ -539,6 +539,41 @@
       "bytes": 4029697,
       "extension": "gif",
       "mime": "image/gif"
+    },
+    "fkpn1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v13/fkpn1.jpg",
+      "sha256": "5b9460a8674f72f19738c58277103e7e39ce0b64933f90a13e21e02b568ae002",
+      "bytes": 56462,
+      "extension": "jpg",
+      "mime": "image/jpeg"
+    },
+    "vkpn1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v13/vkpn1.gif",
+      "sha256": "4d37015d05a1460fadda5cddb8756fecfbed4cfd73262779057c224d1d0fc4b8",
+      "bytes": 3147897,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpn2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v13/vkpn2.gif",
+      "sha256": "42e24d571ea4516e6f90dca8fa88495f83bb330fd216c7db1b3b0a9a3cf2bf43",
+      "bytes": 3081964,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpn3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v13/vkpn3.gif",
+      "sha256": "1747fb2ec38a9be00e17f389c1d52561d25c293170803fb461cb899a2382ff74",
+      "bytes": 4630404,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpn4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v13/vkpn4.gif",
+      "sha256": "17184d82a8113a4340dde2561ca29a66f04b7a13132a4be103375fba390002d7",
+      "bytes": 3703875,
+      "extension": "gif",
+      "mime": "image/gif"
     }
   }
 }
