@@ -16,23 +16,23 @@
       "mime": "video/mp4"
     },
     "vxt1": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v1/vxt1.gif",
-      "sha256": "81d053146377afac12755775d43cdc1142e216eea9c4f4a0888656414d7d2d23",
-      "bytes": 5235615,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vxt1.gif",
+      "sha256": "511230d9071f746338552b535f8359d91963cbcec8035e06d1e9b514fc4ef445",
+      "bytes": 1929728,
       "extension": "gif",
       "mime": "image/gif"
     },
     "vkl3": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v3/vkl3.gif",
-      "sha256": "ac9c0c99ef3f7cf38710b0f92019c5952be3459255ea8919525b231bfcef4c11",
-      "bytes": 9771768,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkl3.gif",
+      "sha256": "eb5ee6ca79da247463b45cd5bbe5ff9322d6304d498cd1f18725a0fedadfe5bf",
+      "bytes": 4013373,
       "extension": "gif",
       "mime": "image/gif"
     },
     "vkl4": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v3/vkl4.gif",
-      "sha256": "8450f8a131d407479eded26cdd98be248ae5eebed573f5d9e173837ab1d8de89",
-      "bytes": 4361123,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkl4.gif",
+      "sha256": "68a4cd01d04339fff7473ac0f0c5b706a39f3e6c4e64ce2674fa8c6fb14caba3",
+      "bytes": 853473,
       "extension": "gif",
       "mime": "image/gif"
     },
@@ -156,9 +156,9 @@
       "mime": "image/jpeg"
     },
     "vkc3": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v6/vkc3.gif",
-      "sha256": "9b2138620738fefc2c03ab050c53b9eeb7382a8f15ba185c841e07bdfe13dd11",
-      "bytes": 13193810,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkc3.gif",
+      "sha256": "aa8f0f1e1f6b0c2648866c9c0ddade452beedaadf7303714b818ef33f6a09376",
+      "bytes": 4075301,
       "extension": "gif",
       "mime": "image/gif"
     },
@@ -191,23 +191,23 @@
       "mime": "image/jpeg"
     },
     "vkcbw1": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v8/vkcbw1.gif",
-      "sha256": "73616a7fea2edc33b17dac583fc3b6e43e38857de02d5eb2d2a2f09dc9c75089",
-      "bytes": 4595499,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcbw1.gif",
+      "sha256": "b42780f24c529664c806139066c468f2686bf215baf50e93d8cd2e24f51d5c5f",
+      "bytes": 3083638,
       "extension": "gif",
       "mime": "image/gif"
     },
     "vxtp1": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v9/vxtp1.gif",
-      "sha256": "8986620da81c44b9c40c9dc30b5008ed67d13785ecc4622e70e9539322455eb9",
-      "bytes": 6495922,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vxtp1.gif",
+      "sha256": "93753024f9fbafbd91563a834d0b5438f9860f1822679fa4fbb0f482e8709325",
+      "bytes": 1783476,
       "extension": "gif",
       "mime": "image/gif"
     },
     "vxtp2": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v9/vxtp2.gif",
-      "sha256": "1586cdbf32af82415821b1a6ed8181fa2df6709eb614ba1ad63b6a2ed4873e07",
-      "bytes": 5638608,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vxtp2.gif",
+      "sha256": "3b86c5835c5aaa54d3cc661230088df8caec885a3f88216070c385317a704280",
+      "bytes": 2648384,
       "extension": "gif",
       "mime": "image/gif"
     },
@@ -219,9 +219,9 @@
       "mime": "image/jpeg"
     },
     "vkbn1": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v10/vkbn1.gif",
-      "sha256": "635da23f359981e5031b9e1e9b6638aabaa0fc9332451c9825b95e8e9b17b57f",
-      "bytes": 6429395,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkbn1.gif",
+      "sha256": "6d49af1239cfbbbc5bd17553a5cf0961288e06f66d7c513bd074a7cbf800460f",
+      "bytes": 2766049,
       "extension": "gif",
       "mime": "image/gif"
     },
@@ -233,9 +233,310 @@
       "mime": "image/jpeg"
     },
     "vkbns1": {
-      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v11/vkbns1.gif",
-      "sha256": "723a24970cfab07fb3b5d41009e1c0125d72e06f45273a25bb8d3d616d202b6c",
-      "bytes": 6014364,
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkbns1.gif",
+      "sha256": "7c3e8bfdc47940fd0884c504abac8fd3bef7dc3b9023b306097fef4617745422",
+      "bytes": 5183356,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkb1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkb1.gif",
+      "sha256": "8ae8c2e11c5f23252c7b495ae1ff1d604530ef41428a6bf49c7f6fa35e8ef174",
+      "bytes": 5032767,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkb2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkb2.gif",
+      "sha256": "f676e643cb32f26048a0aec1c8c0fe1d9f19d2b07ba9fedd9022829a434341c1",
+      "bytes": 5308968,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkb3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkb3.gif",
+      "sha256": "032a78fb09d4254c15fbcc1f8693e3113008635a8e7e6f379024ff1e33f78831",
+      "bytes": 348512,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkbn2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkbn2.gif",
+      "sha256": "2215af48d1cdb3b4637940031eeedb685e8852a9e916891d63a4fe2a0b913253",
+      "bytes": 3784680,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkbn3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkbn3.gif",
+      "sha256": "84c44645f9d2e486b00401cf98730c032b4334535eedf9c4098bc362457286f3",
+      "bytes": 3710690,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkbns2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkbns2.gif",
+      "sha256": "46ae59ee49f0b02f13e275ef0aa51bd8e48a79b038255cb0cee52e2c9c1292f4",
+      "bytes": 5358513,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkbns3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkbns3.gif",
+      "sha256": "c6c5565a849aec40293d11fbbb1d3edba72b3aa92ff9cde1cf8aa01939f8bb63",
+      "bytes": 3172979,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkp1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkp1.gif",
+      "sha256": "bc533fd60064e5e77f5ceea87cf138cf51da79e17f51e7b11b75ee69556e8caa",
+      "bytes": 4800273,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkp2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkp2.gif",
+      "sha256": "ee2d131b4a3cfc0dc70b8c11a67236429751827b08a3929c8cd17d6c11a8a4e0",
+      "bytes": 5302446,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkp3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkp3.gif",
+      "sha256": "da53b31bd0cb2b3af3280237dcc1557606b0ce60b19bcb861a3a6bc5de8f9b85",
+      "bytes": 1684129,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkp4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkp4.gif",
+      "sha256": "3cf25564264005837b0d634780639bd51a479b84b49d3c38e0a5456e810680bc",
+      "bytes": 4894029,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkps1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkps1.gif",
+      "sha256": "4b6b647166f03748d821fca0e4b83df1b0f32b8ef5e4951b9d0abdfd520dd3e4",
+      "bytes": 4723069,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkps2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkps2.gif",
+      "sha256": "9c99e5a02e233d91cc714bf9731794bf260cc01e26ae2e7017d4d50652d320a5",
+      "bytes": 4800504,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkps3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkps3.gif",
+      "sha256": "da53b31bd0cb2b3af3280237dcc1557606b0ce60b19bcb861a3a6bc5de8f9b85",
+      "bytes": 1684129,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkps4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkps4.gif",
+      "sha256": "d8a472deb3d02c035b0e73c71fc0737540d6ce4720438e49e98b72ff28693feb",
+      "bytes": 5931779,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpk1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkpk1.gif",
+      "sha256": "db65a849e18b4c6dddb6c7c8113aab276a380b460fa038b1cb7e49cb5d69284a",
+      "bytes": 5450238,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpk2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkpk2.gif",
+      "sha256": "12ae932f105960ff08c529df57791dc1544e02b3d0de6930bba7e16c3cbfe689",
+      "bytes": 5940649,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpk3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkpk3.gif",
+      "sha256": "d15e1c56ea39cd17906bccb3a11e2b042c23947b0200b4ce9eae5fccc87d4791",
+      "bytes": 2046875,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkpk4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkpk4.gif",
+      "sha256": "9a48eff75d0e9f3adbf37f52a43f494273ad71acea1e6207503f72dbcdb8ac56",
+      "bytes": 1010194,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkco1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkco1.gif",
+      "sha256": "6aa102ce378238e0fbfb0142b55ebc1e9278169d7b65e74dc38cbb54229517b2",
+      "bytes": 5835657,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkco2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkco2.gif",
+      "sha256": "af769f245e9dfcb381639af90ddd817f51635b2fdff62a02ec731b6cab4e63a0",
+      "bytes": 5326732,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkco3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkco3.gif",
+      "sha256": "60d06c89f7dd0146ba679187c029b075f8572650dc107089fa46dfc1a4d18e7c",
+      "bytes": 5741367,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkco4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkco4.gif",
+      "sha256": "4af18b5f261ba5f539db7db3baf86c3cbbf49066d59d5669fa38c7495c1e8ed1",
+      "bytes": 3164228,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkcos1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcos1.gif",
+      "sha256": "279f2368a9707e2fd5c64ad20231ef8f069c8ed8146f5e7f14a9f96c15369888",
+      "bytes": 5442154,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkcos2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcos2.gif",
+      "sha256": "2d75d8c79f3e7458754781b00969969a1c0e132c6e7ba5e0d233594b251b3426",
+      "bytes": 4989039,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkcos3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcos3.gif",
+      "sha256": "60d06c89f7dd0146ba679187c029b075f8572650dc107089fa46dfc1a4d18e7c",
+      "bytes": 5741367,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkcos4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcos4.gif",
+      "sha256": "4af18b5f261ba5f539db7db3baf86c3cbbf49066d59d5669fa38c7495c1e8ed1",
+      "bytes": 3164228,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vks1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vks1.gif",
+      "sha256": "34aa75c4ab42dff546a937720db3ac6a3d878b142ec8be3993872424fc7797cb",
+      "bytes": 5121126,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vks2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vks2.gif",
+      "sha256": "05b568aba8e4c9c3dc8024bb407aa1ebedd270fa860187717faeecb4c080239f",
+      "bytes": 4276882,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vks3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vks3.gif",
+      "sha256": "99ae66b645e567b7fe14d67bc5901a26641b673422045e156519be3cb4c98b1c",
+      "bytes": 5850927,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vks4": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vks4.gif",
+      "sha256": "df80df93122b0ac578c7c6d03fe65d53d6aa881b0868731d810eb8c842ee6a29",
+      "bytes": 3241240,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vksco1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vksco1.gif",
+      "sha256": "28191dde429aa86ed4b84f669e322f6770d9a35541ebb95df78df8378fa13215",
+      "bytes": 5591741,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vksco2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vksco2.gif",
+      "sha256": "e01b68d1fe4480c32043eb05c053c782f463ab924ab315fecf4c5882886e6c1f",
+      "bytes": 2363595,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vksco3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vksco3.gif",
+      "sha256": "68c2cc1e5d46383c2ca438cf3b017737f42d99455d88429d90a4c845bde5c97e",
+      "bytes": 3950865,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkc1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkc1.gif",
+      "sha256": "3a11cd8eead9c541d17424cd82913afc52c3987f6a8ee76c2f02987854160059",
+      "bytes": 5196199,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkc2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkc2.gif",
+      "sha256": "f71f5142d0be146a3428a88becb54ea99e832529c7b1e42e6b4586248b59f0c3",
+      "bytes": 3716565,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkcbw2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcbw2.gif",
+      "sha256": "715908c8816e279c7aba118036a8ac3659aa564873e7d4889829ecf2868f16f3",
+      "bytes": 5951860,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkcbw3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkcbw3.gif",
+      "sha256": "591469158fce38e0297abb71d0067fa2ac5b772d3afa7d83cf95fff5cb0c056f",
+      "bytes": 3055362,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkl1": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkl1.gif",
+      "sha256": "c91f68ea30dedc710943372c9933b000441983ad3d2b0ef7c77fef2d262d03bb",
+      "bytes": 4510911,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vkl2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vkl2.gif",
+      "sha256": "3d7b20ef805ea8545b77cea908449c491bffc1b21908da70c742e055850814fc",
+      "bytes": 2764970,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vxt2": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vxt2.gif",
+      "sha256": "4d818b4d94e856e6dfb1714c86f0cba0082bb0fa74f77da558c73a5aaca669c9",
+      "bytes": 4054819,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vxt3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vxt3.gif",
+      "sha256": "eb3260ab89341dd42912da738589c28aa92d14db99978cbdb676cf175fa2a56b",
+      "bytes": 5023751,
+      "extension": "gif",
+      "mime": "image/gif"
+    },
+    "vxtp3": {
+      "url": "https://github.com/jorvil1993/deviceshop-teclado-media/releases/download/media-v12/vxtp3.gif",
+      "sha256": "e6ca6dbd195dc640c67fecded0a5520fd05b67921f912f0fbc00dfb14cc848ad",
+      "bytes": 4029697,
       "extension": "gif",
       "mime": "image/gif"
     }
